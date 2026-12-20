@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: sunny-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm run start:api
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.21.1
+      - key: MONGODB_DB
+        value: sunny
+      - key: MONGODB_URI
+        sync: false
