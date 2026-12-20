@@ -73,7 +73,7 @@ MongoDB Atlas already stores the tasks. Render hosts the small API that talks to
 3. In Render, create a **Web Service** from that GitHub repo.
 4. Use:
    - Build Command: `npm install`
-   - Start Command: `npm run start:api`
+   - Start Command: `npm start`
    - Health Check Path: `/health`
 5. Add these Render environment variables:
    - `MONGODB_URI` = your Atlas connection string
